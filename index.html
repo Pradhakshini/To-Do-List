@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="todo-container">
+
+        <p class="top-heading">
+            PLAN&nbsp;&nbsp;✦&nbsp;&nbsp;FOCUS&nbsp;&nbsp;✦&nbsp;&nbsp;ACHIEVE
+        </p>
+
+        <h1>To-Do List</h1>
+
+        <p class="subtitle">
+            Small Steps, Every Day!
+        </p>
+
+        <div class="input-section">
+
+            <div class="input-wrapper">
+
+                <span class="input-icon">✎</span>
+
+                <input type="text" id="taskInput" placeholder="Add a new task..." autocomplete="off">
+
+            </div>
+
+
+            <button id="addButton">
+                <span>+</span> Add Task
+            </button>
+
+        </div>
+
+
+        <div class="filter-section">
+
+            <button class="filter-button active-filter" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-button" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-button" data-filter="completed">
+                Completed
+            </button>
+
+        </div>
+
+
+        <!-- Task list -->
+        <ul id="taskList"></ul>
+
+
+        <!-- Counter -->
+        <div class="counter-area">
+
+            <span class="line"></span>
+
+            <p id="taskCounter">
+                0 tasks remaining
+            </p>
+
+            <span class="line"></span>
+
+        </div>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
